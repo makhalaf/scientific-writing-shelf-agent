@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Paper projects created with agent.py stay local by default
+my-paper/
